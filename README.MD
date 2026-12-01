@@ -12,19 +12,6 @@
     <img src="https://img.shields.io/badge/Realtime-Socket.io-black?style=for-the-badge&logo=socket.io" alt="Realtime" />
     <img src="https://img.shields.io/badge/Styling-Tailwind%20CSS-38bdf8?style=for-the-badge&logo=tailwindcss" alt="Tailwind CSS" />
     <img src="https://img.shields.io/badge/License-MIT-emerald?style=for-the-badge" alt="License" />
-  </p>
-</div>
-
----
-
-## 🎥 Video Preview
-
-<div align="center">
-  <a href="https://youtu.be/JgM4OJIKdkY" target="_blank">
-    <img src="https://img.youtube.com/vi/JgM4OJIKdkY/0.jpg" alt="Video Preview" width="600" />
-  </a>
-</div>
-
 ---
 
 ## 🌟 What is Cafe Sync?
